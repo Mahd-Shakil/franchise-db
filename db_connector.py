@@ -7,9 +7,9 @@ def connect_db():
     try:
         # Replace the placeholder values with your MySQL credentials
         conn = mysql.connector.connect(
-            host='localhost',        # Or your database host
-            user='root',    # Your MySQL username
-            password='Mahdshakil123',# Your MySQL password
+            host='database_host',        # Or your database host
+            user='mysql_username',    # Your MySQL username
+            password='mysql_password',# Your MySQL password
             database='franchise_db'
         )
         if conn.is_connected():
